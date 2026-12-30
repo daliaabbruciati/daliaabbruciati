@@ -6,7 +6,6 @@ Front-end developer
 
 * 🌍  Based in Italy
 * 🧠  Proficient in ReactJs, NextJS, Remix, React-router, TailwindCSS
-* ✉️  You can contact me at [daliaabbruciati@gmail.com](mailto:daliaabbruciati@gmail.com)
 
 ## Tech stack ⚙️
 
